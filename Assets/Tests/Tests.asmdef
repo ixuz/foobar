@@ -1,0 +1,17 @@
+{
+  "name": "Tests",
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "references": [
+    "Unity.Collections",
+    "Unity.Entities",
+    "Unity.Entities.Tests"
+  ]
+}
